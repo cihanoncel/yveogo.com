@@ -1,2 +1,2 @@
 # yveogo.com
-Yveogo — Verify, then go. Landing page.
+Yveogo — Check before you apply. Landing page.
