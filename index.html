@@ -61,6 +61,10 @@
   @media (prefers-reduced-motion: reduce) { .hero h1 .scan { animation: none; opacity: 0; } }
   .hero .tag { color: var(--accent); font-size: 1.55rem; font-weight: 700; margin: 0 0 1.6rem; }
   .hero p.lead { color: var(--muted); max-width: 640px; margin: 0 auto; font-size: 1.12rem; line-height: 1.75; }
+  a.cta { display: inline-block; margin-top: 2rem; padding: .85rem 1.6rem; border-radius: 12px;
+          background: var(--accent); color: #020511; font-weight: 700; font-size: 1.02rem;
+          text-decoration: none; box-shadow: 0 0 0 1px rgba(244, 169, 1, .5), 0 8px 28px rgba(244, 169, 1, .18); }
+  a.cta:hover { background: #ffbd2e; }
   section { padding: 4rem 0; border-top: 1px solid var(--line); scroll-margin-top: 72px; }
   h2 { font-size: 1.8rem; letter-spacing: -0.015em; margin: 0 0 1.3rem; padding-left: 1rem;
        border-left: 4px solid var(--accent); line-height: 1.2; }
@@ -96,6 +100,8 @@
   }
   @media (max-width: 640px) {
     .wrap { padding: 0 1.1rem; }
+    header { position: static; }
+    section { scroll-margin-top: 16px; }
     header .wrap { flex-wrap: wrap; row-gap: .4rem; }
     nav { margin-left: -.8rem; }
     nav a { font-size: .88rem; padding: .35rem .6rem; }
@@ -128,6 +134,7 @@
     <p class="tag">Check before you apply.</p>
     <p class="lead">Job listings are full of promises. Yveogo checks the listing text for risk signs —
     so you walk into interviews with your eyes open, not your fingers crossed.</p>
+    <a class="cta" href="https://demo.yveogo.com/">Try the demo &rarr;</a>
   </div>
 
   <section id="shield">
@@ -150,7 +157,7 @@
         <p>High-risk signals were found in the text. This is not a verdict on anyone's character.</p>
       </div>
     </div>
-    <div class="note">We publish risk levels with the risk signs found in the text.
+    <div class="note">Every score comes with the risk signs found in the text.
     A low score means "here's what we found," not a verdict on anyone's character.</div>
     <div class="note"><strong>What this checker can miss</strong><br>
     The checker reads the text you paste — nothing else. It can miss a request for a fee or for ID documents, whether the request is phrased in a way its rules do not catch or only appears later, in messages after you apply. A result with no risk signs found is not a guarantee that a listing is safe. Never send money, gift cards or ID documents before you verify the employer through their official website.</div>
@@ -159,16 +166,16 @@
   <section id="how">
     <h2>How it works</h2>
     <ul class="clean">
-      <li>Risk signs found in the text you paste.</li>
-      <li><strong>Rule engine first.</strong> Scores come with the risk signs found in the text.</li>
+      <li><strong>1. Paste.</strong> Paste the job listing, or a message you received.</li>
+      <li><strong>2. Check.</strong> A fixed set of rules reads the text and looks for risk signs.</li>
+      <li><strong>3. Read the score.</strong> You get a score from 0 to 100, with the risk signs behind it.</li>
     </ul>
   </section>
 
   <section id="employers">
     <h2>For employers</h2>
-    <p style="color:var(--muted)">Think a score misrepresents your company? You can write to us at hello@yveogo.com.
+    <p style="color:var(--muted)">Think a result about your company is wrong? You can write to us at hello@yveogo.com.
     Please include your company name, your company domain, and the title or link of the listing.</p>
-    <div class="note">We describe risk levels with the risk signs found in the text.</div>
   </section>
 
   <section id="contact">
