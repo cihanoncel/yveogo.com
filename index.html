@@ -95,7 +95,7 @@
   a.mail { display: inline-block; color: var(--fg); text-decoration: none; font-weight: 600;
            padding: .7rem 1.2rem; border: 1px solid var(--accent); border-radius: 10px; background: #140f02; }
   a.mail:hover { background: #1f1703; }
-  @media (prefers-reduced-motion: no-preference) {
+  .example { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-top: 1.6rem; align-items: start; } .ex-card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 1.4rem 1.5rem; } .ex-label { font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); margin: 0 0 .7rem; } .ex-listing { color: var(--muted); font-size: .95rem; line-height: 1.75; margin: 0; } .ex-listing mark { background: rgba(236, 101, 100, .18); color: var(--fg); border-radius: 4px; padding: 0 .2em; } .ex-score { font-size: 2.6rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; color: var(--red); } .ex-band { font-weight: 700; margin: .2rem 0 .9rem; } .ex-card ul { margin: 0; padding-left: 1.1rem; color: var(--muted); font-size: .93rem; line-height: 1.65; } .ex-card li { margin-bottom: .35rem; } .signs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1.4rem; } .sign { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1rem 1.1rem; color: var(--muted); font-size: .93rem; line-height: 1.6; } .sign strong { display: block; color: var(--fg); margin-bottom: .2rem; } @media (prefers-reduced-motion: no-preference) {
     html { scroll-behavior: smooth; }
     .band { transition: transform .18s ease; }
     .band:hover { transform: translateY(-4px); }
@@ -111,7 +111,7 @@
     .hero .tag { font-size: 1.3rem; }
     section { padding: 2.8rem 0; }
     h2 { font-size: 1.5rem; }
-    .bands { grid-template-columns: 1fr; }
+    .bands { grid-template-columns: 1fr; } .example, .signs { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -139,7 +139,7 @@
     <a class="cta" href="https://demo.yveogo.com/">Try the demo &rarr;</a>
   </div>
 
-  <section id="shield">
+  <section id="example"> <h2>See it in action</h2> <p style="color:var(--muted)">An invented listing with the kind of wording scam posts use, and what Yveogo shows for it.</p> <div class="example"> <div class="ex-card"> <p class="ex-label">Invented example listing</p> <p class="ex-listing">Remote Data Entry Assistant &mdash; <mark>Immediate Start</mark>! Earn $4,500 per week working from home, <mark>no experience needed</mark>. We will send you a check to purchase your equipment; deposit it and wire back the remaining balance to our vendor. To apply, contact our hiring manager on <mark>Telegram</mark> @hiring_desk_example. Send a copy of your passport and <mark>SSN</mark> for payroll setup. <mark>Limited spots</mark>, apply today!</p> </div> <div class="ex-card"> <p class="ex-label">What the checker shows</p> <div class="ex-score">40</div> <div class="ex-band">High-risk signals detected</div> <ul> <li>Suspicious pattern(s): &ldquo;immediate start&rdquo;, &ldquo;no experience needed&rdquo;, &ldquo;limited spots&rdquo;</li> <li>Off-platform contact / upfront-payment pattern: &ldquo;telegram&rdquo;, &ldquo;ssn&rdquo;</li> <li>The applicant is asked to pay (fees, certification or equipment costs)</li> <li>&lsquo;No experience needed&rsquo; + high salary combination</li> <li>Unrealistically high salary ($234,000) &mdash; role unclear</li> </ul> </div> </div> <div class="note">This is an invented listing, not a real employer. Real results depend on the text you paste, and the checker can miss things (see below).</div> <h3 style="margin:2.2rem 0 0;font-size:1.15rem">What it looks for</h3> <div class="signs"> <div class="sign"><strong>Pay-to-start requests</strong>Fees or equipment costs put on the applicant. Only some phrasings are caught.</div> <div class="sign"><strong>Moving off-platform</strong>Pushing you to Telegram, WhatsApp or personal email.</div> <div class="sign"><strong>Early ID requests</strong>SSN or ID documents asked for up front. Only some phrasings are caught.</div> <div class="sign"><strong>Pressure wording</strong>&ldquo;Limited spots&rdquo;, &ldquo;immediate start&rdquo;, lots of exclamation marks.</div> <div class="sign"><strong>Pay that doesn't add up</strong>Very high pay with no experience needed, or an unrealistic range.</div> <div class="sign"><strong>Email and domain mismatches</strong>Free email services, or a domain that doesn't match the company name.</div> </div> </section>  <section id="shield">
     <h2>Trust Shield</h2>
     <p style="color:var(--muted)">Yveogo gives a trust score from 0 to 100 based on risk signs found in the text.</p>
     <div class="bands">
