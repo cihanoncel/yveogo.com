@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yveogo.com/sitemap.xml
