@@ -1,172 +1,88 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FAQ — Yveogo</title>
-<meta name="description" content="Short answers about what Yveogo does and what its score means.">
-<link rel="canonical" href="https://yveogo.com/faq.html">
-<meta name="theme-color" content="#020511">
+<meta name="description" content="Short answers about Yveogo and the Trust Shield checker.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
 <style>
-  :root { --bg: #020511; --bg2: #0a0f18; --fg: #f2f4f9; --muted: #939dae; --dim: #5b6472;
-          --green: #35c26e; --amber: #f4a901; --red: #ec6564; --line: #131b30;
-          --card: #0a1122; --accent: #f4a901; }
-  * { box-sizing: border-box; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0;
-         background: var(--bg); color: var(--fg); line-height: 1.65;
-         -webkit-font-smoothing: antialiased; }
-  ::selection { background: rgba(244, 169, 1, .35); }
-  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
-  header { padding: .9rem 0; border-bottom: 1px solid var(--line);
-           position: sticky; top: 0; background: rgba(2, 5, 17, .94); z-index: 10; }
-  header .wrap { display: flex; align-items: center; justify-content: space-between; }
-  .logo { font-weight: 800; letter-spacing: 0.3em; font-size: 1.05rem; display: flex; align-items: center; }
-  nav a { color: var(--muted); text-decoration: none; margin-left: .4rem; font-size: 0.93rem;
-          padding: .4rem .8rem; border-radius: 999px; }
-  nav a:hover { color: var(--fg); background: #0f1730; }
-  .hero { text-align: center; padding: 5rem 0 4.5rem; position: relative;
-          background:
-            radial-gradient(600px 320px at 50% 0%, rgba(244, 169, 1, .13), transparent 70%); }
-  .hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 140px;
-                 background: linear-gradient(transparent, var(--bg)); pointer-events: none; }
-  .hero > * { position: relative; z-index: 1; }
-  .hero h1 { font-size: 0; line-height: 0; margin: 0 auto 1rem; width: min(100%, 640px); }
-  .hero h1 svg { display: block; width: 100%; height: auto; overflow: visible; }
-  .hero h1 .scan { opacity: 0; animation: scan 7s ease-in-out .6s 1 both; }
-  @keyframes scan {
-    0%   { opacity: 0; transform: translate(70px, 190px) scale(.5); }
-    9%   { opacity: 1; transform: translate(110px, 190px) scale(1); }
-    46%  { opacity: 1; transform: translate(520px, 190px) scale(1); }
-    52%  { opacity: 1; transform: translate(560px, 190px) scale(1.08); }
-    74%  { opacity: 1; transform: translate(890px, 190px) scale(1); }
-    84%  { opacity: 0; transform: translate(930px, 190px) scale(.5); }
-    100% { opacity: 0; transform: translate(930px, 190px) scale(.5); }
-  }
-  @media (prefers-reduced-motion: reduce) { .hero h1 .scan { animation: none; opacity: 0; } }
-  .hero .tag { color: var(--accent); font-size: 1.55rem; font-weight: 700; margin: 0 0 1.6rem; }
-  .hero p.lead { color: var(--muted); max-width: 640px; margin: 0 auto; font-size: 1.12rem; line-height: 1.75; }
-  a.cta { display: inline-block; margin-top: 2rem; padding: .85rem 1.6rem; border-radius: 12px;
-          background: var(--accent); color: #020511; font-weight: 700; font-size: 1.02rem;
-          text-decoration: none; box-shadow: 0 0 0 1px rgba(244, 169, 1, .5), 0 8px 28px rgba(244, 169, 1, .18); }
-  a.cta:hover { background: #ffbd2e; }
-  section { padding: 4rem 0; border-top: 1px solid var(--line); scroll-margin-top: 72px; }
-  h2 { font-size: 1.8rem; letter-spacing: -0.015em; margin: 0 0 1.3rem; padding-left: 1rem;
-       border-left: 4px solid var(--accent); line-height: 1.2; }
-  .bands { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-top: 1.8rem; }
-  .band { background: var(--card); border: 1px solid var(--line); border-radius: 16px;
-          padding: 1.6rem 1.5rem; position: relative; overflow: hidden; }
-  .band::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: var(--line); }
-  .band.green::before { background: var(--green); }
-  .band.amber::before { background: var(--amber); }
-  .band.red::before { background: var(--red); }
-  .band .score { font-size: 2.6rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 0.5rem; }
-  .band h3 { margin: 0 0 0.6rem; font-size: 1.08rem; line-height: 1.4; }
-  .band p { color: var(--muted); font-size: 0.93rem; line-height: 1.65; margin: 0; }
-  .green .score { color: var(--green); } .amber .score { color: var(--amber); } .red .score { color: var(--red); }
-  ul.clean { list-style: none; padding: 0; margin: 0; }
-  ul.clean li { padding: 1rem 1.2rem; margin-bottom: .6rem; background: var(--card); border: 1px solid var(--line);
-                border-radius: 12px; color: var(--muted); }
-  ul.clean li strong { color: var(--fg); font-weight: 700; }
-  .note { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent);
-          border-radius: 12px; padding: 1.3rem 1.5rem; color: var(--muted);
-          font-size: 0.95rem; line-height: 1.7; margin-top: 1.4rem; }
-  .note strong { color: var(--fg); }
-  footer { border-top: 1px solid var(--line); padding: 2.8rem 0 3.5rem; color: var(--muted);
-           font-size: 0.86rem; text-align: center; }
-  footer p { margin: .3rem 0; }
-  footer a.foot { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
-  a.mail { display: inline-block; color: var(--fg); text-decoration: none; font-weight: 600;
-           padding: .7rem 1.2rem; border: 1px solid var(--accent); border-radius: 10px; background: #140f02; }
-  a.mail:hover { background: #1f1703; }
-  @media (prefers-reduced-motion: no-preference) {
-    html { scroll-behavior: smooth; }
-    .band { transition: transform .18s ease; }
-    .band:hover { transform: translateY(-4px); }
-  }
-  @media (max-width: 640px) {
-    .wrap { padding: 0 1.1rem; }
-    header { position: static; }
-    section { scroll-margin-top: 16px; }
-    header .wrap { flex-wrap: wrap; row-gap: .4rem; }
-    nav { margin-left: -.8rem; }
-    nav a { font-size: .88rem; padding: .35rem .6rem; }
-    .hero { padding: 4rem 0 3.2rem; }
-    .hero .tag { font-size: 1.3rem; }
-    section { padding: 2.8rem 0; }
-    h2 { font-size: 1.5rem; }
-    .bands { grid-template-columns: 1fr; }
-  }
-
-  .doc { padding: 3rem 1.5rem 4rem; max-width: 760px; }
-  .doc h1 { font-size: 2.1rem; letter-spacing: -0.02em; margin: 0 0 .4rem; line-height: 1.2; }
-  .doc .upd { color: var(--muted); margin: 0 0 2rem; font-size: .95rem; }
-  .doc h2 { font-size: 1.25rem; margin: 2.2rem 0 .7rem; padding-left: .8rem; border-left: 4px solid var(--accent); }
-  .doc p, .doc li { color: var(--muted); }
-  .doc li { margin-bottom: .4rem; }
-  .doc a { color: var(--fg); }
-  .logo a { color: var(--fg); text-decoration: none; }
+  :root{ --bg:#070912; --panel:#0b0e1c; --gold:#d8b45a; --gold-faint:rgba(216,180,90,.16);
+    --ink:#ece7da; --muted:#9aa2b1; --line:rgba(216,180,90,.28);
+    --serif:"Playfair Display","Didot","Bodoni MT",Georgia,"Times New Roman",serif;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--gold)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  header{border-bottom:1px solid var(--gold-faint);padding:14px 0}
+  header .wrap{display:flex;align-items:center;gap:11px;max-width:1060px}
+  header img{width:30px;height:30px;border-radius:8px}
+  header span{font-family:var(--serif);letter-spacing:.34em;font-size:.9rem}
+  header a{margin-left:auto;color:var(--muted);text-decoration:none;font-size:.86rem}
+  header a:hover{color:var(--gold)}
+  h1{font-family:var(--serif);font-weight:500;text-align:center;font-size:2rem;letter-spacing:.06em;margin:2.6rem 0 .4rem}
+  .sub{text-align:center;color:var(--muted);margin:0 0 2.2rem}
+  .qa{background:var(--panel);border:1px solid rgba(255,255,255,.07);border-top:2px solid var(--line);border-radius:12px;padding:20px 24px;margin:0 0 16px}
+  .qa h2{font-size:1.05rem;margin:.1rem 0 .5rem}
+  .qa p{color:var(--muted);margin:0;font-size:.95rem}
+  .qa ol{color:var(--muted);margin:0;padding-left:1.2rem;font-size:.95rem}
+  footer{border-top:1px solid var(--gold-faint);padding:2rem 0 2.4rem;text-align:center;color:var(--muted);font-size:.85rem;margin-top:2.6rem}
+  footer .fbrand{font-family:var(--serif);letter-spacing:.34em;color:var(--ink)}
+  footer a{color:var(--muted)} footer a:hover{color:var(--gold)}
 </style>
 </head>
 <body>
-
 <header>
   <div class="wrap">
-    <div class="logo"><a href="/">YVEOGO</a></div>
-    <nav>
-      <a href="/">Home</a>
-    </nav>
+    <img src="data:image/webp;base64,UklGRmgEAABXRUJQVlA4IFwEAAAQFQCdASpgAGAAPp1CmEilpCIhLHyMuLATiWUAzvSsz6T4kZAWv47+SD99MTO3T6v4ISRkUt8UI/fFHz7R/YC88n3bIGnhWg7CU4So3LEh7mJHJsm1sjmlDy3JO55oWFs3kNrLOZVU242qqKUfot/4BGncYI/y+lrLYyF8ac5tVDZCWmeNVrSUZJ2Rl+T61sflolRmjbkckhDYzcdkhHuCnGtbsAqo09av9eecICXpnkAA/vxc1U2eWTtl5e1hlwNQJRWzIr1a+9n842dRW+77cwhOyk5h3riCDEMvNCL7vBZvHvfcjgAOi0NWSjQ86/4OeO2BC9M6+EqJ7NDlhznJW59iFzYdP+RQWHpMgu1+9VoKqh2Ea4mOyJ3s2vHE7uNwXA6FMu6VBOAyYfTHyNIesor/dpayxHyIxVTE5wLk/+1oRULkRHXGRZ5yKhHUDy6tGwB0ziWiDC3E8i09aZYTHTSV4bPNYS93SkbtZYWqxibH4AI8y3mXdeST/5WnR6RrWsNVXNQ6U8m/D6FW08dPBTRZNOoOJgku1iUhf+XqpD/Xg+0KsCXVc6B5xHB0sdnnBzaRJX72yyKsdQOz+LmMJ4/HUbN+6Ff7WMAGNgrWLhEpfL5TTdUFqUeFRJH6dSPXem1bLdO8894BX4eg4VdfvyvoB8PQy5AXRHPJWmocZUkUaeq6JkSh++GmFhxOIS9TbeBng1GtOVmbB0oVQ3CYmDj2YlNV4pQUzyLeO1s3oGOcbpw6mUDtHEbz6C7NPnHyU2MZD0S1Ia4/2xA3Hy+IF94dfH+s+0GzNWQ5nDyLHiQzr3DuRKloyc9b4bIWgQv9EPWEyIQ3cUtoHOFpGMuu2aV3vqm9U42t4vRCc4FC3g6eR1GOqaPlIL53giGBNjMXPkFoD194DvFg+cX3yCwKxcm+CqzC8Wpu5It0GqhsVQw2S9CIKeFzimBX90MniJ1/lMVe18FZaanEP0jqczxAxTMQTmRB/SRNr4nvJBeQlvWG7hIq0z7xRtsAE+4sGIn04dvmFDhmT2TKxaWfRQmU8Y99eYSzVw8AcgI8oP7sgUdH/Hy4P3mJXGYGWkVNVLO4844EFuz7DA4blKaQYA8BnZ+38LQD3dNEgXSJH66gCbBZVBixFpXzWBp6D4fhqpN11FxAz3Ny0ATXLuXkD77jfvy3dg7qipFenIX+hu7X5j0RPoZARG6pXur5OgSyn3QjX9av+gGJgGg0ZFwgt99h246xxGwSQNUIA2guPcvd+vxewHjedwKcAIPSsJF6VfBuEO94tsEG0xLDXAy3gNfE5IjD8wxpK53Gl2LKy3H9XftTcpUokpRBYuNIIlJBeTnnGjBIAkq4Cle9ZkWNL9BjOZM2qNSx3m0OqABoPwi6HJ4X11bkUk2PZ4S6mDgCtqYn8GbeVcz5uLO7zv9/axCLfBYoUk6iTh+MJPoNss8Durg3MTTch6+KIbVhuYfOX46aORjHuHG6O80AAAA=" alt=""><span>YVEOGO</span>
+    <a href="/">← Back to the homepage</a>
   </div>
 </header>
-
-<main>
-<div class="wrap doc">
+<div class="wrap">
   <h1>FAQ</h1>
-  <p class="upd">Short answers about Yveogo.</p>
+  <p class="sub">Short answers about Yveogo.</p>
 
-  <h2>What does Yveogo do?</h2>
-  <p>Yveogo checks the listing text for risk signs. It gives a trust score from 0 to 100 based on risk signs found in the text.</p>
+  <div class="qa"><h2>What does Yveogo do?</h2>
+  <p>Yveogo checks listing text for risk signs. It tells you whether a listing deserves a closer look.</p></div>
 
-  <h2>How does it work?</h2>
+  <div class="qa"><h2>How does it work?</h2>
   <ol>
-    <li><strong>Paste.</strong> Paste the job listing, or a message you received.</li>
-    <li><strong>Check.</strong> A fixed set of rules reads the text and looks for risk signs.</li>
-    <li><strong>Read the score.</strong> You get a score from 0 to 100, with the risk signs behind it.</li>
-  </ol>
+    <li><b>Paste.</b> Paste the job listing, or a message you received.</li>
+    <li><b>Check.</b> Yveogo looks over the text for warning signs.</li>
+    <li><b>Read the result.</b> You get one of three plain answers.</li>
+  </ol></div>
 
-  <h2>What do the scores mean?</h2>
-  <p>80+ means no clear risk signs found. 50&ndash;79 means risk signs or limited evidence. 0&ndash;49 means high-risk signals detected. A low score means &ldquo;here&rsquo;s what we found,&rdquo; not a verdict on anyone&rsquo;s character.</p>
+  <div class="qa"><h2>What do the results mean?</h2>
+  <p>Green means nothing stood out. Amber means something may be off, or there is too little to judge. Red means several warning signs showed up. A red result is a prompt to look closer, not a verdict on anyone's character.</p></div>
 
-  <h2>If I get a high score, is the listing safe?</h2>
-  <p>No. A result with no risk signs found is not a guarantee that a listing is safe. Job scams can start after you apply &mdash; in messages asking for money, checks or ID. Never send money, gift cards or ID documents before you verify the employer through their official website.</p>
+  <div class="qa"><h2>If I get a green result, is the listing safe?</h2>
+  <p>No. A clear result is not a guarantee that a listing is safe. A scam can look fine at first. Verify the employer through their official website before you send money or share personal documents.</p></div>
 
-  <h2>What can the checker miss?</h2>
-  <p>The checker reads the text you paste &mdash; nothing else. It can miss a request for a fee or for ID documents, whether the request is phrased in a way its rules do not catch or only appears later, in messages after you apply.</p>
+  <div class="qa"><h2>Is a result a guarantee?</h2>
+  <p>No. No automated check catches everything. Whatever the result, verify the employer through their official website.</p></div>
 
-  <h2>Should I paste personal information into the demo?</h2>
-  <p>Please do not paste personal information, such as names, phone numbers, home addresses, ID numbers or passwords.</p>
+  <div class="qa"><h2>Should I paste personal information into the demo?</h2>
+  <p>Please do not paste personal information, such as names, phone numbers, home addresses, ID numbers or passwords.</p></div>
 
-  <h2>Does the demo use my IP address?</h2>
-  <p>To limit abuse, the demo may use your IP address to limit how often requests can be made. Our hosting providers may keep their own technical logs.</p>
+  <div class="qa"><h2>Does the demo use my IP address?</h2>
+  <p>To limit abuse, the demo may use your IP address to limit how often requests can be made. Our hosting providers may keep their own technical logs.</p></div>
 
-  <h2>A result about my company looks wrong. What can I do?</h2>
-  <p>You can write to us at <a href="mailto:hello@yveogo.com">hello@yveogo.com</a>. Please include your company name, your company domain, and the title or link of the listing.</p>
+  <div class="qa"><h2>A result about my company looks wrong. What can I do?</h2>
+  <p>You can write to us at <a href="mailto:hello@yveogo.com">hello@yveogo.com</a>. Please include your company name, your company domain, and the title or link of the listing.</p></div>
 
-  <h2>Who is behind Yveogo?</h2>
-  <p>Yveogo is an early, independent project.</p>
+  <div class="qa"><h2>Who is behind Yveogo?</h2>
+  <p>Yveogo is an early, independent project.</p></div>
 
-  <h2>Is this legal advice?</h2>
-  <p>The notes on our <a href="/privacy.html">Privacy &amp; Terms</a> page are not legal advice. The demo is provided as is, for information only. What you do with a result is your decision.</p>
+  <div class="qa"><h2>Is this legal advice?</h2>
+  <p>The notes on our <a href="/privacy.html">Privacy &amp; Terms</a> page are not legal advice. The demo is provided as is, for information only. What you do with a result is your decision.</p></div>
 </div>
-</main>
-
 <footer>
   <div class="wrap">
-    <p><a class="foot" href="/">Yveogo &mdash; Check before you apply.</a></p>
-    <p><a class="foot" href="/privacy.html">Privacy &amp; Terms</a></p>
-    <p>&copy; 2026 Yveogo. All rights reserved.</p>
+    <p class="fbrand">YVEOGO</p>
+    <p><a href="/">Homepage</a> · <a href="/privacy.html">Privacy &amp; Terms</a> · <a href="https://demo.yveogo.com/">Live demo</a></p>
+    <p>Check before you apply.</p>
   </div>
 </footer>
-
 </body>
 </html>
