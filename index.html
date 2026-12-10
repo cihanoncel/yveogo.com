@@ -47,10 +47,10 @@
   /* hero */
   .hero{position:relative;text-align:center;padding:4.2rem 0 3.4rem;overflow:hidden;background:radial-gradient(ellipse 70% 55% at 50% 30%,#10142a 0%,var(--bg) 70%)}
   .hero .ghost{position:absolute;inset:0;pointer-events:none}
-  .hero .ghost span{position:absolute;color:rgba(154,162,177,.13);font-weight:600;letter-spacing:.3em;font-size:.95rem;transition:transform 1.2s ease,opacity 1.2s ease}
+  .hero .ghost span{position:absolute;color:rgba(154,162,177,.24);font-weight:600;letter-spacing:.3em;font-size:.95rem;transition:transform 1.2s ease,opacity 1.2s ease}
   #lens{position:absolute;width:104px;height:104px;margin:-52px 0 0 -52px;border:2px solid var(--gold-soft);border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.14),rgba(255,255,255,.02) 62%);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:38px;opacity:0;pointer-events:none;z-index:2}
   #lens::after{content:"";position:absolute;right:-22px;bottom:-15px;width:40px;height:10px;background:linear-gradient(90deg,#a37f2c,var(--gold));border-radius:6px;transform:rotate(45deg);transform-origin:left center}
-  .hero .seal{width:300px;height:auto;max-width:72vw;border-radius:50%;display:block;margin:0 auto}
+  .hero .seal{width:210px;height:auto;max-width:72vw;border-radius:50%;display:block;margin:0 auto}
   .hero .lockup{display:flex;align-items:center;justify-content:center;gap:16px;margin:1.5rem auto 0}
   .hero .lockup img{width:56px;height:56px;border-radius:12px}
   .hero .lockup .wm{font-family:var(--serif);font-size:clamp(2rem,6vw,2.9rem);letter-spacing:.3em;color:var(--ink);padding-left:.3em}
@@ -122,7 +122,7 @@
   .js .rv{opacity:0;transform:translateY(16px);transition:opacity .9s cubic-bezier(.22,.8,.3,1),transform .9s cubic-bezier(.22,.8,.3,1)}
   .js .rv.on{opacity:1;transform:none}
   @media (prefers-reduced-motion: reduce){ .js .rv{opacity:1;transform:none;transition:none} }
-  @media (max-width:640px){ .nav nav a:not(.btn){display:none} .hero .seal{width:230px} .nav{gap:12px;padding:12px 16px} .nav .brand span{letter-spacing:.22em;font-size:.88rem} .nav nav .btn{white-space:nowrap;padding:.5rem .95rem;letter-spacing:.1em;font-size:.76rem} }
+  @media (max-width:640px){ .nav nav a:not(.btn){display:none} .hero .seal{width:180px} .nav{gap:12px;padding:12px 16px} .nav .brand span{letter-spacing:.22em;font-size:.88rem} .nav nav .btn{white-space:nowrap;padding:.5rem .95rem;letter-spacing:.1em;font-size:.76rem} }
 </style>
 </head>
 <body>
@@ -145,7 +145,7 @@
     <span style="left:74%;top:12%">FAKE JOB</span>
     <span style="left:70%;top:74%">PHISHING</span>
     <span style="left:16%;top:78%">VISHING</span>
-    <span style="left:44%;top:6%">SPOOFING</span>
+    <span style="left:34%;top:5%">SPOOFING</span>
   </div>
   <div id="lens">✓</div>
   <div class="wrap" style="position:relative;z-index:1">
@@ -260,7 +260,7 @@
     <p class="fbrand">YVEOGO</p>
     <p><a href="#shield">Trust Shield</a> · <a href="#how">How it works</a> · <a href="#employers">Employers</a> · <a href="#contact">Contact</a></p>
     <p>Yveogo is an early, independent project.</p>
-    <p><a href="/privacy.html">Privacy &amp; Terms</a> · <a href="/faq.html">FAQ</a> · <a href="https://demo.yveogo.com/">Live demo</a></p>
+    <p><a href="/privacy.html">Privacy &amp; Terms</a> · <a href="/faq.html">FAQ</a> · <a href="/help.html">Help</a> · <a href="https://demo.yveogo.com/">Live demo</a></p>
     <p>Check before you apply.</p>
   </div>
 </footer>
