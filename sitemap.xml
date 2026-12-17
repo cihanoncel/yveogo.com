@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://yveogo.com/</loc></url>
-<url><loc>https://yveogo.com/help.html</loc></url>
-<url><loc>https://yveogo.com/faq.html</loc></url>
-<url><loc>https://yveogo.com/guides/equipment-fee.html</loc></url>
-<url><loc>https://yveogo.com/privacy.html</loc></url>
+<url><loc>https://yveogo.com/</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://yveogo.com/privacy.html</loc><lastmod>2026-12-17</lastmod></url>
+<url><loc>https://yveogo.com/guides/equipment-fee.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

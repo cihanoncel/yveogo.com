@@ -67,5 +67,7 @@ window.YVEOGO_ES = {
  ivb:"Para empleadores",
  iv:"Si cree que un resultado sobre su empresa está equivocado, escríbanos. Incluya el nombre de la empresa, su sitio web y el título o el enlace de la oferta.",
  fb:"Un proyecto independiente en etapa inicial.",
+ rh:"Guía (en inglés): <a href=\"guides/equipment-fee.html\" hreflang=\"en\">¿Le piden pagar equipo o capacitación antes de empezar un trabajo?</a>",
+ fr:"Guía: pagos por equipo (en inglés)",
  fg:"Privacidad y condiciones"
 };
