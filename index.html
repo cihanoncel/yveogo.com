@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yveogo Trust Shield</title>
-<meta name="claude:search" content="Yveogo Trust Shield: a free checker where you paste a job listing or a recruiter message and see a colour-coded risk level with what to do next. Dark blue header with a gold shield logo, a large paste box, a colour-coded result card and a section on how reliable the result is. English and Spanish. Similar to a scam checker or job-scam detector.">
 <meta name="description" content="Paste a job listing or a message you received and see its risk level and what to do next. Free, no account, no AI.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://demo.yveogo.com; base-uri 'none'; form-action 'none'; object-src 'none'">
@@ -13,6 +12,11 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yveogo.com/">
 <meta property="og:image" content="https://yveogo.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Yveogo">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://yveogo.com/">
 <link rel="stylesheet" href="stil.css">
 </head>
@@ -84,23 +88,28 @@
     <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 12h12M9 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><div><b data-i18n="i1b">The wording</b><span data-i18n="i1">Whether the text looks like patterns often seen in scam listings.</span></div></li>
     <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 9v12M12 12.5c0-1.4 1.3-2.2 3-2.2s3 .8 3 2.2-1.3 2-3 2.3-3 .9-3 2.3 1.3 2.2 3 2.2 3-.8 3-2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><div><b data-i18n="i2b">Pay</b><span data-i18n="i2">Whether the pay is in the usual range for that job, or too high to be real.</span></div></li>
     <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="8" width="22" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m5 9 10 8 10-8" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b data-i18n="i3b">Email and website</b><span data-i18n="i3">Whether the contact address belongs to the company, or is a free address anyone can open.</span></div></li>
-    <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="5" y="5" width="13" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="12" y="10" width="13" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b data-i18n="i4b">Copied listings</b><span data-i18n="i4">Whether the same text was posted many times, or in many places, in a short time.</span></div></li>
-    <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 4 26 8v7c0 6-4.6 10.5-11 12C8.6 25.5 4 21 4 15V8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 11v6M15 20.5v.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><div><b data-i18n="i5b">What we can’t check yet</b><span data-i18n="i5">We can’t yet check public complaints about a company automatically. Search the company’s name yourself for that.</span></div></li>
+    <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 4 26 8v7c0 6-4.6 10.5-11 12C8.6 25.5 4 21 4 15V8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 11v6M15 20.5v.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><div><b data-i18n="i5b">What we can’t check yet</b><span data-i18n="i5">We can’t yet check public complaints about a company, or whether the same listing was posted many times. Search the company’s name yourself for that.</span></div></li>
    </ul>
 
    <div class="olcum">
     <h3 data-i18n="ob">Our latest measurement</h3>
+    <p data-i18n="renk">Red means we found clear warning signs. Yellow means we found no clear sign, or there was too little to judge. The checker never says a listing is safe.</p>
     <div class="cubuk">
-     <div class="bas"><span data-i18n="c1">Warned on fake listings</span><span id="o-yak">70%</span></div>
+     <div class="bas"><span data-i18n="c1">Red on clear money or ID scams</span><span id="o-yak">41%</span></div>
      <div class="yol"><div class="dol yes" id="o-yak-c"></div></div>
-     <p data-i18n="c1p">So it misses some fake listings. Stay careful even when the result looks clean.</p>
+     <p data-i18n="c1p">These ask for a fee, a gift card, your ID, or a move to a chat app.</p>
     </div>
     <div class="cubuk">
-     <div class="bas"><span data-i18n="c2">Warned by mistake on clean listings</span><span id="o-yan">13%</span></div>
-     <div class="yol"><div class="dol sar" id="o-yan-c"></div></div>
-     <p data-i18n="c2p">A warning does not mean the listing is surely fake. Wrong warnings are more common on remote listings.</p>
+     <div class="bas"><span data-i18n="c3">Red on subtler scams</span><span id="o-ince">6%</span></div>
+     <div class="yol"><div class="dol yes" id="o-ince-c"></div></div>
+     <p data-i18n="c3p">So most scams still show yellow. Treat yellow as “check it yourself”, never as safe.</p>
     </div>
-    <p class="kaynak" id="o-kaynak">Measured: December 15, 2026 · engine v22 · 606 fake and 2,000 clean listings from the public EMSCAD dataset.</p>
+    <div class="cubuk">
+     <div class="bas"><span data-i18n="c2">Red by mistake on honest listings</span><span id="o-yan">3%</span></div>
+     <div class="yol"><div class="dol sar" id="o-yan-c"></div></div>
+     <p data-i18n="c2p">Red does not prove a listing is fake. Check the company on its own website.</p>
+    </div>
+    <p class="kaynak" id="o-kaynak">Measured: December 17, 2026 · the live checker · 290 scam and 290 honest test listings we wrote from scam types described by the FTC, FBI and BBB. On 606 older real fake listings (EMSCAD), it showed red for only 1 of them.</p>
    </div>
   </div>
  </div>
@@ -125,10 +134,10 @@
  <div class="ic">
   <h2 id="sss-b" data-i18n="sb">Common questions</h2>
   <details><summary data-i18n="q1">Is the text I paste stored?</summary><p data-i18n="a1">No. The text is used only for the check. It is not stored and not sent to any other service. If requests come in too fast, the IP address is looked at to stop abuse, but it is not stored. The companies that host the site may keep their own technical logs. Details on the <a href="privacy.html">Privacy</a> page.</p></details>
-  <details><summary data-i18n="q2">If the result says “Nothing stood out”, is the listing safe?</summary><p data-i18n="a2">No. No automated check catches everything. A job that asks for money, gift cards, an equipment fee, or ID before a formal offer is a job to stop, whatever the result.</p></details>
+  <details><summary data-i18n="q2">If the result is yellow, not red, is the listing safe?</summary><p data-i18n="a2">No. Yellow only means we found no clear warning sign. No automated check catches everything. A job that asks for money, gift cards, an equipment fee, or ID before a formal offer is a job to stop, whatever the result.</p></details>
   <details><summary data-i18n="q3">Do you use AI?</summary><p data-i18n="a3">No. Trust Shield works with set rules. The same text always gets the same result.</p></details>
   <details><summary data-i18n="q4">Why does it sometimes warn on an honest listing?</summary><p data-i18n="a4">Some honest listings leave things out: no company website, no pay, a free email address. So on a yellow or red result, check the company on its own website; it usually takes a few minutes.</p></details>
-  <details><summary data-i18n="q6">Why don’t you show the score or the reason for a warning?</summary><p data-i18n="a6">Scammers can use this site too. If we showed the score or which rule raised the warning, they could keep editing their listing until no warning shows. So we only tell you the colour (green, yellow, red) and what to do next. That is what you need.</p></details>
+  <details><summary data-i18n="q6">Why don’t you show the score or the reason for a warning?</summary><p data-i18n="a6">Scammers can use this site too. If we showed the score or which rule raised the warning, they could keep editing their listing until no warning shows. So we only tell you the colour (yellow or red) and what to do next. That is what you need.</p></details>
   <details><summary data-i18n="q5">Who runs it? Does it cost money?</summary><p data-i18n="a5">Yveogo is an early, independent project. The check is free. There are no ads and no tracking code.</p></details>
   <p class="rehber" data-i18n="rh">Guide: <a href="guides/equipment-fee.html">Asked to pay for equipment or training before you start a job?</a></p>
  </div>
@@ -139,7 +148,7 @@
   <div>
    <h2 id="ilt-b" data-i18n="ib">Write to us</h2>
    <p data-i18n="ip">One address for questions, corrections and suggestions:</p>
-   <p><a href="mailto:hello@yveogo.com"><b>hello@yveogo.com</b></a></p>
+   <p><!--email_off--><a href="mailto:hello@yveogo.com"><b>hello@yveogo.com</b></a><!--/email_off--></p>
   </div>
   <div>
    <h3 data-i18n="ivb">For employers</h3>

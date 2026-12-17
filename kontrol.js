@@ -33,7 +33,7 @@ const R = {
    y:["Aun así, confirme la empresa en su propio sitio web.","Nunca pague ni envíe su identificación antes de una oferta formal de empleo."],
    n:["Pegue la oferta completa e inténtelo de nuevo.","Antes de postularse, confirme la empresa en su propio sitio web."]
   },
-  kaynak:o=>`Medición: ${tarih(o.tarih,'es')} · motor ${o.motor} · ${n(o.sahteSayi,'es')} ofertas falsas y ${n(o.temizSayi,'es')} legítimas del conjunto de datos público EMSCAD. Avisos equivocados en ofertas remotas legítimas: alrededor del ${o.uzaktanYanlis}%.`
+  kaynak:o=>`Medición: ${tarih(o.tarih,'es')} · el verificador en línea · ${n(o.sahteSayi,'es')} ofertas de estafa y ${n(o.temizSayi,'es')} honestas de prueba, escritas por nosotros a partir de tipos de estafa descritos por la FTC, el FBI y el BBB. En ${n(o.emscadSahte,'es')} ofertas falsas reales más antiguas (EMSCAD), salió rojo solo en ${o.emscadKirmizi} de ellas.`
  },
  en: {
   k:"Looks risky", s:"Be careful", y:"Nothing stood out", n:"Could not evaluate",
@@ -57,7 +57,7 @@ const R = {
    y:["Still confirm the company on its own website.","Never pay money or send ID before a formal job offer."],
    n:["Paste the whole listing and try again.","Before you apply, confirm the company on its own website."]
   },
-  kaynak:o=>`Measured: ${tarih(o.tarih,'en')} · engine ${o.motor} · ${n(o.sahteSayi,'en')} fake and ${n(o.temizSayi,'en')} clean listings from the public EMSCAD dataset. Wrong warnings on clean remote listings: about ${o.uzaktanYanlis}%.`
+  kaynak:o=>`Measured: ${tarih(o.tarih,'en')} · the live checker · ${n(o.sahteSayi,'en')} scam and ${n(o.temizSayi,'en')} honest test listings we wrote from scam types described by the FTC, FBI and BBB. On ${n(o.emscadSahte,'en')} older real fake listings (EMSCAD), it showed red for only ${o.emscadKirmizi} of them.`
  }
 };
 /* Dolandırıcının siteyi "deneme tahtası" yapmaması için (KARTAL kararı, 17 Ara 2026, "1. yol"):
@@ -96,6 +96,7 @@ function olcumKur(){
  $('o-yan').textContent = o.yanlisUyari + '%';
  $('o-yak-c').style.width = o.yakalama + '%';
  $('o-yan-c').style.width = o.yanlisUyari + '%';
+ if (o.ince != null && $('o-ince')) { $('o-ince').textContent = o.ince + '%'; $('o-ince-c').style.width = o.ince + '%'; }
  $('o-kaynak').textContent = R[dil].kaynak(o);
 }
 

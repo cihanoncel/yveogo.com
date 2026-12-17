@@ -6,14 +6,17 @@ window.YVEOGO_AYAR = {
   metinAlani: "text",
   /* Dil: "otomatik" (tarayıcı İspanyolca ise ES, değilse EN), "en" ya da "es". Türkçe yok (KARTAL kararı, 17 Ara 2026). */
   varsayilanDil: "otomatik",
-  /* Sitede gösterilen ölçüm. Motor her değiştiğinde yeni ölçümle güncellenir. */
+  /* Sitede gösterilen ölçüm: CANLI denetleyicinin (Worker yveogo-score-preview) kendi kodu, 17 Ara 2026.
+     Canlı motor hiç "yeşil" vermez (en iyi sonuç sarı), bu yüzden ölçüm "kırmızı" oranlarıdır.
+     Test seti: v23 modern setler (290 dolandırıcılık: 170 açık + 120 ince; 290 dürüst). Motor değişirse yeniden ölçülür. */
   olcum: {
-    yakalama: 70,      /* sahte ilanların yüzde kaçında uyarı verdi */
-    yanlisUyari: 13,   /* temiz ilanların yüzde kaçında yanlışlıkla uyarı verdi */
-    uzaktanYanlis: 29, /* uzaktan (remote) temiz ilanlarda yanlış uyarı yüzdesi */
-    tarih: "2026-12-15",
-    motor: "v22",
-    sahteSayi: 606,
-    temizSayi: 2000
+    yakalama: 41,      /* açık para/kimlik/sohbet uygulaması isteyen dolandırıcılıkta kırmızı yüzdesi (70/170) */
+    ince: 6,           /* daha ince dolandırıcılıkta kırmızı yüzdesi (7/120) */
+    yanlisUyari: 3,    /* dürüst ilanlarda yanlışlıkla kırmızı yüzdesi (10/290) */
+    tarih: "2026-12-17",
+    sahteSayi: 290,
+    temizSayi: 290,
+    emscadSahte: 606,  /* eski gerçek sahte ilanlar (EMSCAD dev) */
+    emscadKirmizi: 1   /* bunlardan kırmızı çıkan */
   }
 };
