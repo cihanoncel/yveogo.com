@@ -33,7 +33,7 @@ const R = {
    y:["Aun así, confirme la empresa en su propio sitio web.","Nunca pague ni envíe su identificación antes de una oferta formal de empleo."],
    n:["Pegue la oferta completa e inténtelo de nuevo.","Antes de postularse, confirme la empresa en su propio sitio web."]
   },
-  kaynak:o=>`Medición: ${tarih(o.tarih,'es')} · el verificador en línea · ${n(o.sahteSayi,'es')} ofertas de estafa y ${n(o.temizSayi,'es')} honestas de prueba, escritas aparte a partir de tipos de estafa descritos por la FTC, el FBI y el BBB, y guardadas sin abrir hasta terminar el verificador. Salió verde en ${o.temizYesil} de las honestas y en ninguna de las estafas. Las ofertas falsas reales más antiguas (EMSCAD) a menudo se leen como ofertas normales: de ${n(o.emscadSahte,'es')}, salió rojo en ${o.emscadKirmizi} y verde en ${o.emscadYesil}.`
+  kaynak:o=>`Medición: ${tarih(o.tarih,'es')} · el verificador en línea · ${n(o.sahteSayi,'es')} ofertas de estafa y ${n(o.temizSayi,'es')} honestas de prueba, escritas aparte a partir de tipos de estafa descritos por la FTC, el FBI y el BBB, y guardadas sin abrir hasta terminar el verificador. Salió verde en ${o.temizYesil} de las honestas y en ninguna de las estafas. Las ofertas falsas reales más antiguas (EMSCAD) a menudo se leen como ofertas normales: de ${n(o.emscadSahte,'es')}, salió rojo en ${o.emscadKirmizi} y verde en ${o.emscadYesil}. De ${n(o.emscadDurust,'es')} ofertas honestas reales más antiguas, salió rojo por error en ${o.emscadDurustKirmizi}.`
  },
  en: {
   k:"Looks risky", s:"Be careful", y:"Nothing stood out", n:"Could not evaluate",
@@ -57,7 +57,7 @@ const R = {
    y:["Still confirm the company on its own website.","Never pay money or send ID before a formal job offer."],
    n:["Paste the whole listing and try again.","Before you apply, confirm the company on its own website."]
   },
-  kaynak:o=>`Measured: ${tarih(o.tarih,'en')} · the live checker · ${n(o.sahteSayi,'en')} scam and ${n(o.temizSayi,'en')} honest test listings, written separately from scam types described by the FTC, FBI and BBB and kept sealed until the checker was finished. It showed green on ${o.temizYesil} of the honest listings and on none of the scams. Older real fake listings (EMSCAD) often read like normal ads: of ${n(o.emscadSahte,'en')}, it showed red for ${o.emscadKirmizi} and green for ${o.emscadYesil}.`
+  kaynak:o=>`Measured: ${tarih(o.tarih,'en')} · the live checker · ${n(o.sahteSayi,'en')} scam and ${n(o.temizSayi,'en')} honest test listings, written separately from scam types described by the FTC, FBI and BBB and kept sealed until the checker was finished. It showed green on ${o.temizYesil} of the honest listings and on none of the scams. Older real fake listings (EMSCAD) often read like normal ads: of ${n(o.emscadSahte,'en')}, it showed red for ${o.emscadKirmizi} and green for ${o.emscadYesil}. Of ${n(o.emscadDurust,'en')} older real honest listings, it showed red by mistake for ${o.emscadDurustKirmizi}.`
  }
 };
 /* Dolandırıcının siteyi "deneme tahtası" yapmaması için (KARTAL kararı, 17 Ara 2026, "1. yol"):

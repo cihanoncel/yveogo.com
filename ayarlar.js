@@ -6,19 +6,21 @@ window.YVEOGO_AYAR = {
   metinAlani: "text",
   /* Dil: "otomatik" (tarayıcı İspanyolca ise ES, değilse EN), "en" ya da "es". Türkçe yok (KARTAL kararı, 17 Ara 2026). */
   varsayilanDil: "otomatik",
-  /* Sitede gösterilen ölçüm: CANLI denetleyici motor v24b (Worker yveogo-score-preview), 17 Ara 2026.
-     Kör set kor5 (ayrı yazılmış, motor bitene kadar mühürlü, SHA d7d9161d…9f56): 70 açık + 25 ince dolandırıcılık, 55 dürüst.
+  /* Sitede gösterilen ölçüm: CANLI denetleyici motor v24d (Worker yveogo-score-preview), 17 Ara 2026.
+     Kör set kor6 (ayrı yazılmış, motor dondurulana kadar mühürlü, SHA e922a440…a050): 70 açık + 40 ince dolandırıcılık, 70 dürüst.
      EMSCAD kilitli sınav (260 eski gerçek sahte ilan) bir kez ölçüldü. Motor değişirse yeniden ölçülür. */
   olcum: {
-    yakalama: 63,      /* açık para/kimlik/sohbet uygulaması isteyen dolandırıcılıkta kırmızı yüzdesi (44/70) */
-    ince: 16,          /* daha ince dolandırıcılıkta kırmızı yüzdesi (4/25) */
-    yanlisUyari: 5,    /* dürüst ilanlarda yanlışlıkla kırmızı yüzdesi (3/55 = %5,5) */
+    yakalama: 79,      /* açık para/kimlik/sohbet uygulaması isteyen dolandırıcılıkta kırmızı yüzdesi (55/70 = %78,6) */
+    ince: 15,          /* daha ince dolandırıcılıkta kırmızı yüzdesi (6/40) */
+    yanlisUyari: 0,    /* dürüst ilanlarda yanlışlıkla kırmızı yüzdesi (0/70) */
     tarih: "2026-12-17",
-    sahteSayi: 95,
-    temizSayi: 55,
-    temizYesil: 14,    /* dürüst ilanlarda yeşil (14/55); dolandırıcılıkta yeşil 0/95 */
+    sahteSayi: 110,
+    temizSayi: 70,
+    temizYesil: 3,     /* dürüst ilanlarda yeşil (3/70); dolandırıcılıkta yeşil 0/110 */
     emscadSahte: 260,  /* eski gerçek sahte ilanlar (EMSCAD kilitli sınav) */
-    emscadKirmizi: 0,  /* bunlardan kırmızı çıkan */
-    emscadYesil: 6     /* bunlardan yeşil çıkan */
+    emscadKirmizi: 4,  /* bunlardan kırmızı çıkan */
+    emscadYesil: 6,    /* bunlardan yeşil çıkan */
+    emscadDurust: 5104,      /* eski gerçek dürüst ilanlar (aynı sınav) */
+    emscadDurustKirmizi: 21  /* bunlardan yanlışlıkla kırmızı çıkan (%0,4) */
   }
 };
