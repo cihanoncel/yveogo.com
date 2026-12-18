@@ -34,7 +34,7 @@ window.YVEOGO_ES = {
  c1:"Rojo en estafas claras de dinero o identificación",
  c1p:"Son las que piden un pago, una tarjeta de regalo, su identificación o pasar a una app de chat.",
  c3:"Rojo en estafas más sutiles",
- c3p:"O sea, la mayoría de las estafas sigue saliendo en amarillo. Tome el amarillo como “verifíquelo usted”, nunca como seguro.",
+ c3p:"Algunas estafas siguen saliendo en amarillo, y unas pocas en verde. Tome el amarillo y el verde como “verifíquelo usted”, nunca como seguro.",
  c2:"Rojo por error en ofertas honestas",
  c2p:"El rojo no prueba que la oferta sea falsa. Verifique la empresa en su propio sitio web.",
  yb:"Si envió dinero o compartió sus datos",

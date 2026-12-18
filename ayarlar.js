@@ -6,21 +6,24 @@ window.YVEOGO_AYAR = {
   metinAlani: "text",
   /* Dil: "otomatik" (tarayıcı İspanyolca ise ES, değilse EN), "en" ya da "es". Türkçe yok (KARTAL kararı, 17 Ara 2026). */
   varsayilanDil: "otomatik",
-  /* Sitede gösterilen ölçüm: CANLI denetleyici motor v24d (Worker yveogo-score-preview), 17 Ara 2026.
-     Kör set kor6 (ayrı yazılmış, motor dondurulana kadar mühürlü, SHA e922a440…a050): 70 açık + 40 ince dolandırıcılık, 70 dürüst.
-     EMSCAD kilitli sınav (260 eski gerçek sahte ilan) bir kez ölçüldü. Motor değişirse yeniden ölçülür. */
+  /* Sitede gösterilen ölçüm: denetleyici motor v26a (Worker yveogo-score-preview), 18 Ara 2026.
+     Kilitli set kor12 (iki ayrı kör yazar, SHA 80db2347…6c1): 20 açık + 60 ince dolandırıcılık, 80 dürüst.
+     kor12 hiçbir ayarda kullanılmadı; her sürüm için bir kez, yalnız toplam ölçüldü.
+     EMSCAD kilitli sınav (260 eski gerçek sahte + 5104 dürüst) v26a için bir kez ölçüldü. Motor değişirse yeniden ölçülür. */
   olcum: {
-    yakalama: 79,      /* açık para/kimlik/sohbet uygulaması isteyen dolandırıcılıkta kırmızı yüzdesi (55/70 = %78,6) */
-    ince: 15,          /* daha ince dolandırıcılıkta kırmızı yüzdesi (6/40) */
-    yanlisUyari: 0,    /* dürüst ilanlarda yanlışlıkla kırmızı yüzdesi (0/70) */
-    tarih: "2026-12-17",
-    sahteSayi: 110,
-    temizSayi: 70,
-    temizYesil: 3,     /* dürüst ilanlarda yeşil (3/70); dolandırıcılıkta yeşil 0/110 */
+    yakalama: 100,     /* açık para/kimlik/sohbet uygulaması isteyen dolandırıcılıkta kırmızı yüzdesi (20/20) */
+    ince: 65,          /* daha ince dolandırıcılıkta kırmızı yüzdesi (39/60) */
+    yanlisUyari: 4,    /* dürüst ilanlarda yanlışlıkla kırmızı yüzdesi (3/80 = %3,75) */
+    tarih: "2026-12-18",
+    sahteSayi: 80,
+    acikSayi: 20,      /* bunlardan açık dolandırıcılık */
+    inceSayi: 60,      /* bunlardan ince dolandırıcılık */
+    temizSayi: 80,
+    temizYesil: 44,    /* dürüst ilanlarda yeşil (44/80) */
+    sahteYesil: 6,     /* dolandırıcılıkta yeşil (6/80) */
     emscadSahte: 260,  /* eski gerçek sahte ilanlar (EMSCAD kilitli sınav) */
-    emscadKirmizi: 4,  /* bunlardan kırmızı çıkan */
-    emscadYesil: 6,    /* bunlardan yeşil çıkan */
+    emscadYesil: 10,   /* bunlardan yeşil çıkan */
     emscadDurust: 5104,      /* eski gerçek dürüst ilanlar (aynı sınav) */
-    emscadDurustKirmizi: 21  /* bunlardan yanlışlıkla kırmızı çıkan (%0,4) */
+    emscadDurustKirmizi: 13  /* bunlardan yanlışlıkla kırmızı çıkan (%0,25) */
   }
 };
