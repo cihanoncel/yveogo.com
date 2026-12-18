@@ -18,16 +18,16 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://yveogo.com/">
-<link rel="stylesheet" href="stil.css?v=5">
+<link rel="stylesheet" href="stil.css?v=6">
 </head>
 <body>
 <a class="atla" href="#ilan" data-i18n="atla">Skip to the check box</a>
 
 <header class="ust">
  <div class="ic">
-  <a class="marka" href="#" aria-label="Yveogo">
-   <svg viewBox="0 0 34 38" aria-hidden="true"><path d="M17 1 32 6v11c0 9.5-6.3 16.8-15 20C8.3 33.8 2 26.5 2 17V6Z" fill="#e0b252"/><path d="M17 4 29 8v9c0 7.8-5 14-12 16.8C10 31 5 24.8 5 17V8Z" fill="#0f1a2e"/><path d="M10 11h4.6l2.4 5 2.4-5H24l-5 8.6V27h-4v-7.4Z" fill="#e0b252"/></svg>
-   <span>YVEOGO</span>
+  <a class="marka" href="#" aria-label="Yveogo Trust Shield">
+   <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17.5" cy="17.5" r="10" fill="none" stroke="#e0b252" stroke-width="3.6"/><path d="M12.5 14.5h10M12.5 19.5h6.5" stroke="#f4f1e8" stroke-width="2.6" stroke-linecap="round"/><path d="M25 25l7.5 7.5" stroke="#e0b252" stroke-width="4.4" stroke-linecap="round"/></svg>
+   <span class="ad">yveogo</span><span class="urun">Trust Shield</span>
   </a>
   <nav class="menu" aria-label="Main menu">
    <a class="gm" href="#guven" data-i18n="m1">How reliable</a>
@@ -45,14 +45,9 @@
 <main>
 <section class="kahraman band" aria-labelledby="baslik">
  <div class="ic">
-  <div>
+  <div class="giris">
    <h1 id="baslik" data-i18n="h1">Check before you apply.</h1>
    <p class="alt" data-i18n="alt">Paste a job listing or a message you received. Trust Shield shows the risk level as a colour and tells you what to do next.</p>
-   <ul class="sozler">
-    <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span data-i18n="s1">Free. No account needed.</span></li>
-    <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span data-i18n="s2">The text you paste is not stored.</span></li>
-    <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span data-i18n="s3">No AI. It works with set rules.</span></li>
-   </ul>
   </div>
 
   <div class="kutu">
@@ -76,28 +71,43 @@
    <div id="sonuc" role="status" aria-live="polite"></div>
    <p class="uyari-kucuk" data-i18n="garanti">A result is not a guarantee; it shows you where to look more closely. Whatever the result, confirm any job offer on the company’s own website.</p>
   </div>
+
+  <div class="ek">
+   <ul class="sozler">
+    <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span data-i18n="s1">Free. No account needed.</span></li>
+    <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span data-i18n="s2">The text you paste is not stored.</span></li>
+    <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><span data-i18n="s3">No AI. It works with set rules.</span></li>
+   </ul>
+   <div class="renkler">
+    <h2 id="renk-b" data-i18n="lt">Every check gives one of four colours</h2>
+    <ul aria-labelledby="renk-b">
+     <li class="rk"><span class="nokta" aria-hidden="true"></span><span data-i18n="lr"><b>Red:</b> stop. Do not send money, ID or bank details.</span></li>
+     <li class="rs"><span class="nokta" aria-hidden="true"></span><span data-i18n="ly"><b>Yellow:</b> check the company yourself before you reply.</span></li>
+     <li class="ry"><span class="nokta" aria-hidden="true"></span><span data-i18n="lg"><b>Green:</b> still check the company. Not a guarantee.</span></li>
+     <li class="rn"><span class="nokta" aria-hidden="true"></span><span data-i18n="ln"><b>Grey:</b> we could not judge it. Check it yourself.</span></li>
+    </ul>
+   </div>
+  </div>
  </div>
 </section>
 
 <section class="guven band" id="guven" aria-labelledby="guven-b">
  <div class="ic">
   <h2 id="guven-b" data-i18n="gb">How far can you trust the result?</h2>
-  <p data-i18n="gp">We tell you plainly what we check, what we can’t check, and how often we get it wrong.</p>
+  <p data-i18n="gp">We tell you plainly how it works, what it can’t see, and how often we get it wrong.</p>
   <div class="iki">
    <ul class="ilke">
-    <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 12h12M9 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><div><b data-i18n="i1b">The wording</b><span data-i18n="i1">Whether the text looks like patterns often seen in scam listings.</span></div></li>
-    <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 9v12M12 12.5c0-1.4 1.3-2.2 3-2.2s3 .8 3 2.2-1.3 2-3 2.3-3 .9-3 2.3 1.3 2.2 3 2.2 3-.8 3-2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><div><b data-i18n="i2b">Pay</b><span data-i18n="i2">Whether the pay is in the usual range for that job, or too high to be real.</span></div></li>
-    <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="8" width="22" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m5 9 10 8 10-8" fill="none" stroke="currentColor" stroke-width="2"/></svg><div><b data-i18n="i3b">Email and website</b><span data-i18n="i3">Whether the contact address belongs to the company, or is a free address anyone can open.</span></div></li>
-    <li><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M15 4 26 8v7c0 6-4.6 10.5-11 12C8.6 25.5 4 21 4 15V8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15 11v6M15 20.5v.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><div><b data-i18n="i5b">What we can’t check yet</b><span data-i18n="i5">We can’t yet check public complaints about a company, or whether the same listing was posted many times. Search the company’s name yourself for that.</span></div></li>
+    <li><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 12h12M9 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><div><b data-i18n="i1b">How it works</b><span data-i18n="i1">The checker reads the whole text with fixed rules and gives one colour. We don’t publish the rules or the reason for a colour, so scammers can’t write around them.</span></div></li>
+    <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="11" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11.8 12a3.2 3.2 0 1 1 4.6 2.9c-.9.4-1.4 1.1-1.4 2v.8M15 21v.4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><div><b data-i18n="i5b">What it can’t see</b><span data-i18n="i5">A text check can’t see everything about a company. Search the company’s name yourself before you apply.</span></div></li>
    </ul>
 
    <div class="olcum">
     <h3 data-i18n="ob">Our latest measurement</h3>
-    <p data-i18n="renk">Red means we found clear warning signs. Yellow means we found no clear sign, but the listing lacks details an honest ad usually has, or there was too little to judge. Green means it reads like a normal job ad and nothing stood out. Green is not a guarantee: the checker never says a listing is safe.</p>
+    <p data-i18n="renk">Red means stop: do not send money, ID or bank details. Yellow means check the company yourself. Green means check it too. Green is not a guarantee: the checker never says a listing is safe.</p>
     <div class="cubuk">
      <div class="bas"><span data-i18n="c1">Red on clear money or ID scams</span><span id="o-yak">100%</span></div>
      <div class="yol"><div class="dol yes" id="o-yak-c"></div></div>
-     <p data-i18n="c1p">These ask for a fee, a gift card, your ID, or a move to a chat app.</p>
+     <p data-i18n="c1p">If you see red, stop and do not send anything.</p>
     </div>
     <div class="cubuk">
      <div class="bas"><span data-i18n="c3">Red on subtler scams</span><span id="o-ince">65%</span></div>
@@ -136,7 +146,7 @@
   <details><summary data-i18n="q1">Is the text I paste stored?</summary><p data-i18n="a1">No. The text is used only for the check. It is not stored and not sent to any other service. If requests come in too fast, the IP address is looked at to stop abuse, but it is not stored. The companies that host the site may keep their own technical logs. Details on the <a href="privacy.html">Privacy</a> page.</p></details>
   <details><summary data-i18n="q2">If the result is yellow or green, is the listing safe?</summary><p data-i18n="a2">No. Yellow and green only mean we found no clear warning sign. No automated check catches everything. A job that asks for money, gift cards, an equipment fee, or ID before a formal offer is a job to stop, whatever the result.</p></details>
   <details><summary data-i18n="q3">Do you use AI?</summary><p data-i18n="a3">No. Trust Shield works with set rules. The same text always gets the same result.</p></details>
-  <details><summary data-i18n="q4">Why does it sometimes warn on an honest listing?</summary><p data-i18n="a4">Some honest listings leave things out: no company website, no pay, a free email address. So on a yellow or red result, check the company on its own website; it usually takes a few minutes.</p></details>
+  <details><summary data-i18n="q4">Why does it sometimes warn on an honest listing?</summary><p data-i18n="a4">No check is perfect, and an honest listing can look unusual. On a yellow or red result, check the company on its own website; it usually takes a few minutes.</p></details>
   <details><summary data-i18n="q6">Why don’t you show the score or the reason for a warning?</summary><p data-i18n="a6">Scammers can use this site too. If we showed the score or which rule raised the warning, they could keep editing their listing until no warning shows. So we only tell you the colour (yellow or red) and what to do next. That is what you need.</p></details>
   <details><summary data-i18n="q5">Who runs it? Does it cost money?</summary><p data-i18n="a5">Yveogo is an early, independent project. The check is free. There are no ads and no tracking code.</p></details>
   <p class="rehber" data-i18n="rh">Guide: <a href="guides/equipment-fee.html">Asked to pay for equipment or training before you start a job?</a></p>
@@ -166,9 +176,9 @@
  </div>
 </footer>
 
-<script src="ayarlar.js?v=5"></script>
-<script src="ornekler.js?v=5"></script>
-<script src="dil.js?v=5"></script>
-<script src="kontrol.js?v=5"></script>
+<script src="ayarlar.js?v=6"></script>
+<script src="ornekler.js?v=6"></script>
+<script src="dil.js?v=6"></script>
+<script src="kontrol.js?v=6"></script>
 </body>
 </html>

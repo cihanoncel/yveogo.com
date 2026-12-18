@@ -12,11 +12,9 @@ const R = {
  es: {
   k:"Parece riesgosa", s:"Cuidado", y:"No se vio nada raro", n:"No se pudo evaluar",
   kp:"Este texto tiene señales que suelen aparecer en ofertas fraudulentas. No es un juicio sobre nadie; siga los pasos de abajo.",
-  sp:"Puede que algo no esté bien, o hay muy poca información para juzgar. Verifique la empresa usted mismo antes de postularse.",
+  sp:"Puede que algo no esté bien. Verifique la empresa usted mismo antes de postularse.",
   yp:"No vimos ningún problema destacado en este texto. Eso no significa que la oferta sea segura.",
-  np:{"YETERSİZ BİLGİ":"No pudimos evaluar este texto. Esta herramienta solo revisa ofertas en inglés. Si su oferta está en inglés, péguela completa: título, sueldo, empresa y cómo postularse.",
-      "DEĞERLENDİRİLEMEDİ":"Este texto no se pudo evaluar. Por ahora solo se pueden evaluar ofertas en inglés.",
-      "":"Este texto no se pudo evaluar. Esta herramienta solo revisa ofertas en inglés. Si su oferta está en inglés, péguela completa e inténtelo de nuevo."},
+  np:{"":"No pudimos evaluar este texto. Esta herramienta solo revisa ofertas en inglés. Si su oferta está en inglés, péguela completa e inténtelo de nuevo."},
   /* Sunucu öğüdü sadece {tr,en} verir; İspanyolcası burada sabit (sunucunun genel öğüdünün çevirisi, her renkte aynı). */
   ogut:"Este resultado no es una garantía. Antes de postularse, abra usted mismo la página de empleos de la empresa y busque allí el mismo trabajo. Si le piden un pago, dinero para equipo, identificación o datos bancarios antes de una oferta formal de empleo, no siga adelante.",
   unutma:"Recuerde", ne:"Qué hacer ahora",
@@ -38,11 +36,9 @@ const R = {
  en: {
   k:"Looks risky", s:"Be careful", y:"Nothing stood out", n:"Could not evaluate",
   kp:"This text has signs that often show up in scam listings. This is not a verdict on anyone; follow the steps below.",
-  sp:"Something may be off, or there is too little to judge. Check the company yourself before you apply.",
+  sp:"Something may be off. Check the company yourself before you apply.",
   yp:"Nothing stood out in this text. This does not mean the listing is safe.",
-  np:{"YETERSİZ BİLGİ":"We could not judge this text. This tool checks only listings in English. If your listing is in English, paste all of it: title, pay, company and how to apply.",
-      "DEĞERLENDİRİLEMEDİ":"This text could not be evaluated. For now only listings in English can be evaluated.",
-      "":"This text could not be evaluated. This tool checks only listings in English. If your listing is in English, paste all of it and try again."},
+  np:{"":"We could not judge this text. This tool checks only listings in English. If your listing is in English, paste all of it and try again."},
   unutma:"Remember", ne:"What to do now",
   ornek:"Example result (for an invented listing).",
   bos:"First paste a listing or a message.",
